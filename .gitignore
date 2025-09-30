@@ -1,0 +1,11 @@
+﻿# Ignore data, local env & mlflow runs
+data/raw/
+data/processed/
+.env
+__pycache__/
+*.pyc
+mlruns/
+.vscode/
+.DS_Store
+# NOTE: if you want to push joblib models, remove models/ from here and use Git LFS
+models/
